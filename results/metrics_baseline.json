@@ -1,0 +1,39 @@
+{
+  "n": 30,
+  "field_accuracy": {
+    "plaintiff": 0.8333333333333334,
+    "defendant": 1.0,
+    "incident_date": 0.3,
+    "letter_date": 0.6333333333333333,
+    "medical_expenses": 0.9666666666666667,
+    "demand_amount": 0.9333333333333333,
+    "injuries (F1)": 0.4077777777777778,
+    "injuries (recall)": 0.3777777777777778,
+    "injuries (precision)": 0.4666666666666667,
+    "injuries (exact set)": 0.26666666666666666
+  },
+  "group_accuracy": {
+    "parties": 0.9166666666666667,
+    "dates": 0.4666666666666667,
+    "amounts": 0.95,
+    "injuries": 0.4077777777777778
+  },
+  "date_accuracy_by_format": {
+    "abbr_ord": 0.0,
+    "day_first": 0.75,
+    "iso": 0.5555555555555556,
+    "legal": 0.0,
+    "long": 0.5714285714285714,
+    "short_year": 0.0,
+    "us_numeric": 1.0
+  },
+  "date_format_counts": {
+    "legal": 7,
+    "us_numeric": 9,
+    "iso": 9,
+    "long": 14,
+    "day_first": 8,
+    "abbr_ord": 6,
+    "short_year": 7
+  }
+}

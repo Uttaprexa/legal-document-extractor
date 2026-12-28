@@ -1,0 +1,355 @@
+{
+  "doc_01": {
+    "plaintiff": "Marcus Nguyen",
+    "defendant": "Brightway Logistics Inc.",
+    "incident_date": "2023-12-15",
+    "letter_date": "2024-07-04",
+    "injuries": [
+      "disc herniation at L4-L5"
+    ],
+    "medical_expenses": 86150,
+    "demand_amount": null
+  },
+  "doc_02": {
+    "plaintiff": "Hannah Abernathy",
+    "defendant": "Redline Delivery Services, Inc.",
+    "incident_date": "2023-03-13",
+    "letter_date": "2023-06-04",
+    "injuries": [
+      "anterior cruciate ligament tear"
+    ],
+    "medical_expenses": 16150,
+    "demand_amount": 60000
+  },
+  "doc_03": {
+    "plaintiff": "Hannah Delgado",
+    "defendant": "Evergreen Home Supply Inc.",
+    "incident_date": "2023-02-27",
+    "letter_date": "2023-08-23",
+    "injuries": [
+      "cracked ribs"
+    ],
+    "medical_expenses": 49050,
+    "demand_amount": 148000
+  },
+  "doc_04": {
+    "plaintiff": "Castillo, Marcus",
+    "defendant": "Redline Delivery Services Inc.",
+    "incident_date": "2023-05-22",
+    "letter_date": "2024-04-06",
+    "injuries": [
+      "neck sprain",
+      "whiplash",
+      "dislocated shoulder"
+    ],
+    "medical_expenses": 12800,
+    "demand_amount": 52000
+  },
+  "doc_05": {
+    "plaintiff": "Sofia Tran",
+    "defendant": "Evergreen Home Supply Corp.",
+    "incident_date": "2023-12-15",
+    "letter_date": "2024-04-10",
+    "injuries": [
+      "dislocated shoulder",
+      "neck sprain",
+      "whiplash"
+    ],
+    "medical_expenses": 15000,
+    "demand_amount": 74000
+  },
+  "doc_06": {
+    "plaintiff": "Robert Hargrove",
+    "defendant": "Brightway Logistics LLC",
+    "incident_date": "2023-11-11",
+    "letter_date": "2024-05-11",
+    "injuries": [
+      "disc herniation at L4-L5"
+    ],
+    "medical_expenses": 66050,
+    "demand_amount": 286000
+  },
+  "doc_07": {
+    "plaintiff": "Thomas Nguyen",
+    "defendant": "Cobalt Retail Group Corp.",
+    "incident_date": "2024-06-13",
+    "letter_date": "2025-03-31",
+    "injuries": [
+      "disc herniation at L4-L5"
+    ],
+    "medical_expenses": 20000,
+    "demand_amount": 51000
+  },
+  "doc_08": {
+    "plaintiff": "Emily Raman",
+    "defendant": "Pinnacle Rentals Inc.",
+    "incident_date": "2024-04-29",
+    "letter_date": "2025-01-22",
+    "injuries": [
+      "whiplash"
+    ],
+    "medical_expenses": 50000,
+    "demand_amount": 200000
+  },
+  "doc_09": {
+    "plaintiff": "Aisha Hargrove",
+    "defendant": "Keystone Freight LLC",
+    "incident_date": "2024-07-17",
+    "letter_date": "2024-11-04",
+    "injuries": [
+      "wrist fracture"
+    ],
+    "medical_expenses": 17550,
+    "demand_amount": 60000
+  },
+  "doc_10": {
+    "plaintiff": "Emily Delgado",
+    "defendant": "Northgate Transit, Inc.",
+    "incident_date": "2023-08-11",
+    "letter_date": "2023-11-08",
+    "injuries": [
+      "wrist fracture",
+      "fractured ribs",
+      "head trauma with concussive symptoms"
+    ],
+    "medical_expenses": 15000,
+    "demand_amount": 56000
+  },
+  "doc_11": {
+    "plaintiff": "Marcus Whitfield",
+    "defendant": "Cobalt Retail Group Inc.",
+    "incident_date": "2023-11-20",
+    "letter_date": "2024-05-31",
+    "injuries": [
+      "cracked ribs"
+    ],
+    "medical_expenses": 40000,
+    "demand_amount": 113000
+  },
+  "doc_12": {
+    "plaintiff": "Brennan, Hannah",
+    "defendant": "Harborview Grocers, Inc.",
+    "incident_date": "2023-06-11",
+    "letter_date": "2024-03-21",
+    "injuries": [
+      "anterior cruciate ligament tear",
+      "deep cut to the face requiring stitches",
+      "broken ribs"
+    ],
+    "medical_expenses": 15000,
+    "demand_amount": 75000
+  },
+  "doc_13": {
+    "plaintiff": "Tran, Hannah",
+    "defendant": "Brightway Logistics LLC",
+    "incident_date": "2023-10-11",
+    "letter_date": "2024-01-01",
+    "injuries": [
+      "broken ribs"
+    ],
+    "medical_expenses": 25000,
+    "demand_amount": 75000
+  },
+  "doc_14": {
+    "plaintiff": "Robert Tran",
+    "defendant": "Brightway Logistics, Corp.",
+    "incident_date": "2023-09-13",
+    "letter_date": "2024-01-03",
+    "injuries": [
+      "dislocated shoulder",
+      "anterior cruciate ligament tear"
+    ],
+    "medical_expenses": 84700,
+    "demand_amount": 395000
+  },
+  "doc_15": {
+    "plaintiff": "Priya Kowalski",
+    "defendant": "Harborview Grocers LLC",
+    "incident_date": "2024-04-26",
+    "letter_date": "2024-10-16",
+    "injuries": [
+      "deep cut to the face requiring stitches"
+    ],
+    "medical_expenses": 43800,
+    "demand_amount": 134000
+  },
+  "doc_16": {
+    "plaintiff": "Alvarez, Aisha",
+    "defendant": "Harborview Grocers Inc.",
+    "incident_date": "2023-11-18",
+    "letter_date": "2024-08-27",
+    "injuries": [
+      "cervical strain",
+      "disc herniation at L4-L5",
+      "anterior cruciate ligament tear"
+    ],
+    "medical_expenses": 27450,
+    "demand_amount": 120000
+  },
+  "doc_17": {
+    "plaintiff": "Emily Raman",
+    "defendant": "Keystone Freight LLC",
+    "incident_date": "2024-01-24",
+    "letter_date": "2024-06-21",
+    "injuries": [
+      "torn ACL",
+      "herniated disc",
+      "deep cut to the face"
+    ],
+    "medical_expenses": 40000,
+    "demand_amount": 121000
+  },
+  "doc_18": {
+    "plaintiff": "Daniel Raman",
+    "defendant": "Brightway Logistics, LLC",
+    "incident_date": "2024-05-01",
+    "letter_date": "2025-05-08",
+    "injuries": [
+      "facial laceration"
+    ],
+    "medical_expenses": 30000,
+    "demand_amount": 120000
+  },
+  "doc_19": {
+    "plaintiff": "James Hargrove",
+    "defendant": "Summit Ridge Properties LLC",
+    "incident_date": "2024-07-26",
+    "letter_date": "2025-07-25",
+    "injuries": [
+      "deep cut to the face",
+      "ruptured ACL"
+    ],
+    "medical_expenses": 75000,
+    "demand_amount": 343000
+  },
+  "doc_20": {
+    "plaintiff": "Daniel Nguyen",
+    "defendant": "Northgate Transit LLC",
+    "incident_date": "2023-08-29",
+    "letter_date": "2024-03-15",
+    "injuries": [
+      "broken ribs",
+      "ruptured ACL"
+    ],
+    "medical_expenses": 16250,
+    "demand_amount": 50000
+  },
+  "doc_21": {
+    "plaintiff": "Maria Abernathy",
+    "defendant": "Pinnacle Rentals LLC",
+    "incident_date": "2023-12-27",
+    "letter_date": "2024-07-26",
+    "injuries": [
+      "dislocated shoulder",
+      "torn ACL"
+    ],
+    "medical_expenses": 84500,
+    "demand_amount": 250000
+  },
+  "doc_22": {
+    "plaintiff": "Abernathy, Priya",
+    "defendant": "Northgate Transit, Inc.",
+    "incident_date": "2024-01-24",
+    "letter_date": "2024-09-07",
+    "injuries": [
+      "facial laceration"
+    ],
+    "medical_expenses": 45000,
+    "demand_amount": 144000
+  },
+  "doc_23": {
+    "plaintiff": "Grace Alvarez",
+    "defendant": "Keystone Freight Inc.",
+    "incident_date": "2024-09-28",
+    "letter_date": "2025-02-13",
+    "injuries": [
+      "mild traumatic brain injury"
+    ],
+    "medical_expenses": 56450,
+    "demand_amount": 200000
+  },
+  "doc_24": {
+    "plaintiff": "Thomas Okafor",
+    "defendant": "Harborview Grocers Inc.",
+    "incident_date": "2024-10-04",
+    "letter_date": "2025-04-06",
+    "injuries": [
+      "anterior cruciate ligament tear"
+    ],
+    "medical_expenses": 78050,
+    "demand_amount": 250000
+  },
+  "doc_25": {
+    "plaintiff": "Thomas Raman",
+    "defendant": "Cobalt Retail Group Inc.",
+    "incident_date": "2024-10-28",
+    "letter_date": "2025-05-14",
+    "injuries": [
+      "deep cut to the face",
+      "herniated disc",
+      "shoulder dislocation"
+    ],
+    "medical_expenses": 40000,
+    "demand_amount": 185000
+  },
+  "doc_26": {
+    "plaintiff": "Grace Nguyen",
+    "defendant": "Redline Delivery Services Corp.",
+    "incident_date": "2023-10-10",
+    "letter_date": "2024-09-18",
+    "injuries": [
+      "slipped disc"
+    ],
+    "medical_expenses": 30000,
+    "demand_amount": 112000
+  },
+  "doc_27": {
+    "plaintiff": "Emily Brennan",
+    "defendant": "Cobalt Retail Group, Inc.",
+    "incident_date": "2024-04-09",
+    "letter_date": "2024-10-24",
+    "injuries": [
+      "ruptured ACL",
+      "neck sprain",
+      "whiplash"
+    ],
+    "medical_expenses": 30000,
+    "demand_amount": 84000
+  },
+  "doc_28": {
+    "plaintiff": "Priya Nguyen",
+    "defendant": "Brightway Logistics LLC",
+    "incident_date": "2023-05-10",
+    "letter_date": "2024-05-30",
+    "injuries": [
+      "neck sprain",
+      "shoulder dislocation"
+    ],
+    "medical_expenses": 40000,
+    "demand_amount": 150000
+  },
+  "doc_29": {
+    "plaintiff": "Daniel Whitfield",
+    "defendant": "Evergreen Home Supply LLC",
+    "incident_date": "2024-09-25",
+    "letter_date": "2025-03-19",
+    "injuries": [
+      "dislocated shoulder",
+      "slipped disc",
+      "deep cut to the face"
+    ],
+    "medical_expenses": 50000,
+    "demand_amount": 200000
+  },
+  "doc_30": {
+    "plaintiff": "Carlos Nguyen",
+    "defendant": "Brightway Logistics, Inc.",
+    "incident_date": "2023-10-17",
+    "letter_date": "2024-08-04",
+    "injuries": [
+      "slipped disc"
+    ],
+    "medical_expenses": 30000,
+    "demand_amount": 80000
+  }
+}

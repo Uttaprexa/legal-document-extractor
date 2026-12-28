@@ -1,0 +1,31 @@
+doc_id,plaintiff,defendant,incident_date,letter_date,injuries,medical_expenses,demand_amount
+doc_01,Marcus Nguyen,Brightway Logistics Inc.,2023-12-15,2024-07-04,disc herniation at L4-L5,86150,
+doc_02,Hannah Abernathy,"Redline Delivery Services, Inc.",2023-03-13,2023-06-04,anterior cruciate ligament tear,16150,60000.0
+doc_03,Hannah Delgado,Evergreen Home Supply Inc.,2023-02-27,2023-08-23,cracked ribs,49050,148000.0
+doc_04,"Castillo, Marcus",Redline Delivery Services Inc.,2023-05-22,2024-04-06,neck sprain; whiplash; dislocated shoulder,12800,52000.0
+doc_05,Sofia Tran,Evergreen Home Supply Corp.,2023-12-15,2024-04-10,dislocated shoulder; neck sprain; whiplash,15000,74000.0
+doc_06,Robert Hargrove,Brightway Logistics LLC,2023-11-11,2024-05-11,disc herniation at L4-L5,66050,286000.0
+doc_07,Thomas Nguyen,Cobalt Retail Group Corp.,2024-06-13,2025-03-31,disc herniation at L4-L5,20000,51000.0
+doc_08,Emily Raman,Pinnacle Rentals Inc.,2024-04-29,2025-01-22,whiplash,50000,200000.0
+doc_09,Aisha Hargrove,Keystone Freight LLC,2024-07-17,2024-11-04,wrist fracture,17550,60000.0
+doc_10,Emily Delgado,"Northgate Transit, Inc.",2023-08-11,2023-11-08,wrist fracture; fractured ribs; head trauma with concussive symptoms,15000,56000.0
+doc_11,Marcus Whitfield,Cobalt Retail Group Inc.,2023-11-20,2024-05-31,cracked ribs,40000,113000.0
+doc_12,"Brennan, Hannah","Harborview Grocers, Inc.",2023-06-11,2024-03-21,anterior cruciate ligament tear; deep cut to the face requiring stitches; broken ribs,15000,75000.0
+doc_13,"Tran, Hannah",Brightway Logistics LLC,2023-10-11,2024-01-01,broken ribs,25000,75000.0
+doc_14,Robert Tran,"Brightway Logistics, Corp.",2023-09-13,2024-01-03,dislocated shoulder; anterior cruciate ligament tear,84700,395000.0
+doc_15,Priya Kowalski,Harborview Grocers LLC,2024-04-26,2024-10-16,deep cut to the face requiring stitches,43800,134000.0
+doc_16,"Alvarez, Aisha",Harborview Grocers Inc.,2023-11-18,2024-08-27,cervical strain; disc herniation at L4-L5; anterior cruciate ligament tear,27450,120000.0
+doc_17,Emily Raman,Keystone Freight LLC,2024-01-24,2024-06-21,torn ACL; herniated disc; deep cut to the face,40000,121000.0
+doc_18,Daniel Raman,"Brightway Logistics, LLC",2024-05-01,2025-05-08,facial laceration,30000,120000.0
+doc_19,James Hargrove,Summit Ridge Properties LLC,2024-07-26,2025-07-25,deep cut to the face; ruptured ACL,75000,343000.0
+doc_20,Daniel Nguyen,Northgate Transit LLC,2023-08-29,2024-03-15,broken ribs; ruptured ACL,16250,50000.0
+doc_21,Maria Abernathy,Pinnacle Rentals LLC,2023-12-27,2024-07-26,dislocated shoulder; torn ACL,84500,250000.0
+doc_22,"Abernathy, Priya","Northgate Transit, Inc.",2024-01-24,2024-09-07,facial laceration,45000,144000.0
+doc_23,Grace Alvarez,Keystone Freight Inc.,2024-09-28,2025-02-13,mild traumatic brain injury,56450,200000.0
+doc_24,Thomas Okafor,Harborview Grocers Inc.,2024-10-04,2025-04-06,anterior cruciate ligament tear,78050,250000.0
+doc_25,Thomas Raman,Cobalt Retail Group Inc.,2024-10-28,2025-05-14,deep cut to the face; herniated disc; shoulder dislocation,40000,185000.0
+doc_26,Grace Nguyen,Redline Delivery Services Corp.,2023-10-10,2024-09-18,slipped disc,30000,112000.0
+doc_27,Emily Brennan,"Cobalt Retail Group, Inc.",2024-04-09,2024-10-24,ruptured ACL; neck sprain; whiplash,30000,84000.0
+doc_28,Priya Nguyen,Brightway Logistics LLC,2023-05-10,2024-05-30,neck sprain; shoulder dislocation,40000,150000.0
+doc_29,Daniel Whitfield,Evergreen Home Supply LLC,2024-09-25,2025-03-19,dislocated shoulder; slipped disc; deep cut to the face,50000,200000.0
+doc_30,Carlos Nguyen,"Brightway Logistics, Inc.",2023-10-17,2024-08-04,slipped disc,30000,80000.0

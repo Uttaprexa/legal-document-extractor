@@ -1,0 +1,11 @@
+doc_id,doc_type,field,gold,predicted,failure_type
+doc_01,settlement_response,demand_amount,250000,77700,"wrong amount selected, distractor figure (format: k)"
+doc_05,settlement_response,demand_amount,74000,74500,"wrong amount selected, distractor figure (format: commas)"
+doc_14,settlement_response,demand_amount,395000,88100,"wrong amount selected, distractor figure (format: commas)"
+doc_16,intake_memo,letter_date,2024-08-27,,date not found (format: us_numeric)
+doc_19,settlement_response,letter_date,2025-07-25,1925-07-25,wrong date (format: short_year)
+doc_19,settlement_response,demand_amount,343000,72800,"wrong amount selected, distractor figure (format: commas)"
+doc_24,settlement_response,demand_amount,250000,49500,"wrong amount selected, distractor figure (format: commas)"
+doc_27,settlement_response,defendant,Cobalt Retail Group Inc.,"Brandt Whitaker, P.C.",party name partial or wrong
+doc_27,settlement_response,demand_amount,84000,84900,"wrong amount selected, distractor figure (format: commas)"
+doc_30,settlement_response,demand_amount,80000,80600,"wrong amount selected, distractor figure (format: commas)"

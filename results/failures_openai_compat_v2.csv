@@ -1,0 +1,2 @@
+doc_id,doc_type,field,gold,predicted,failure_type
+doc_01,settlement_response,demand_amount,250000,,amount not found (format: k)

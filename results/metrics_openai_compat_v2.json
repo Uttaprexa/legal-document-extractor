@@ -1,0 +1,39 @@
+{
+  "n": 30,
+  "field_accuracy": {
+    "plaintiff": 1.0,
+    "defendant": 1.0,
+    "incident_date": 1.0,
+    "letter_date": 1.0,
+    "medical_expenses": 1.0,
+    "demand_amount": 0.9666666666666667,
+    "injuries (F1)": 1.0,
+    "injuries (recall)": 1.0,
+    "injuries (precision)": 1.0,
+    "injuries (exact set)": 1.0
+  },
+  "group_accuracy": {
+    "parties": 1.0,
+    "dates": 1.0,
+    "amounts": 0.9833333333333334,
+    "injuries": 1.0
+  },
+  "date_accuracy_by_format": {
+    "abbr_ord": 1.0,
+    "day_first": 1.0,
+    "iso": 1.0,
+    "legal": 1.0,
+    "long": 1.0,
+    "short_year": 1.0,
+    "us_numeric": 1.0
+  },
+  "date_format_counts": {
+    "legal": 7,
+    "us_numeric": 9,
+    "iso": 9,
+    "long": 14,
+    "day_first": 8,
+    "abbr_ord": 6,
+    "short_year": 7
+  }
+}

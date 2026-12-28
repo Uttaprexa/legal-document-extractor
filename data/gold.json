@@ -1,0 +1,832 @@
+[
+  {
+    "id": "doc_01",
+    "gold": {
+      "plaintiff": "Marcus Nguyen",
+      "defendant": "Brightway Logistics Inc.",
+      "incident_date": "2023-12-15",
+      "letter_date": "2024-07-04",
+      "injuries": [
+        "herniated_disc"
+      ],
+      "medical_expenses": 86150,
+      "demand_amount": 250000
+    },
+    "meta": {
+      "doc_type": "settlement_response",
+      "incident_date_style": "legal",
+      "letter_date_style": "us_numeric",
+      "medical_amount_style": "commas",
+      "demand_amount_style": "k"
+    },
+    "rendered": {
+      "incident": "the 15th day of December, 2023",
+      "letter": "07/04/2024",
+      "med": "$86,150",
+      "demand": "$250K"
+    }
+  },
+  {
+    "id": "doc_02",
+    "gold": {
+      "plaintiff": "Hannah Abernathy",
+      "defendant": "Redline Delivery Services Inc.",
+      "incident_date": "2023-03-13",
+      "letter_date": "2023-06-04",
+      "injuries": [
+        "torn_acl"
+      ],
+      "medical_expenses": 16150,
+      "demand_amount": 60000
+    },
+    "meta": {
+      "doc_type": "incident_summary",
+      "incident_date_style": "iso",
+      "letter_date_style": "long",
+      "medical_amount_style": "commas",
+      "demand_amount_style": "commas_cents"
+    },
+    "rendered": {
+      "incident": "2023-03-13",
+      "letter": "June 4, 2023",
+      "med": "$16,150",
+      "demand": "$60,000.00"
+    }
+  },
+  {
+    "id": "doc_03",
+    "gold": {
+      "plaintiff": "Hannah Delgado",
+      "defendant": "Evergreen Home Supply Inc.",
+      "incident_date": "2023-02-27",
+      "letter_date": "2023-08-23",
+      "injuries": [
+        "rib_fracture"
+      ],
+      "medical_expenses": 49050,
+      "demand_amount": 148000
+    },
+    "meta": {
+      "doc_type": "incident_summary",
+      "incident_date_style": "long",
+      "letter_date_style": "long",
+      "medical_amount_style": "commas",
+      "demand_amount_style": "commas_cents"
+    },
+    "rendered": {
+      "incident": "February 27, 2023",
+      "letter": "August 23, 2023",
+      "med": "$49,050",
+      "demand": "$148,000.00"
+    }
+  },
+  {
+    "id": "doc_04",
+    "gold": {
+      "plaintiff": "Marcus Castillo",
+      "defendant": "Redline Delivery Services Inc.",
+      "incident_date": "2023-05-22",
+      "letter_date": "2024-04-06",
+      "injuries": [
+        "shoulder_dislocation",
+        "whiplash"
+      ],
+      "medical_expenses": 12800,
+      "demand_amount": 52000
+    },
+    "meta": {
+      "doc_type": "intake_memo",
+      "incident_date_style": "day_first",
+      "letter_date_style": "legal",
+      "medical_amount_style": "approx",
+      "demand_amount_style": "commas_cents"
+    },
+    "rendered": {
+      "incident": "22 May 2023",
+      "letter": "the 6th day of April, 2024",
+      "med": "approximately $12,800",
+      "demand": "$52,000.00"
+    }
+  },
+  {
+    "id": "doc_05",
+    "gold": {
+      "plaintiff": "Sofia Tran",
+      "defendant": "Evergreen Home Supply Corp.",
+      "incident_date": "2023-12-15",
+      "letter_date": "2024-04-10",
+      "injuries": [
+        "shoulder_dislocation",
+        "whiplash"
+      ],
+      "medical_expenses": 15000,
+      "demand_amount": 74000
+    },
+    "meta": {
+      "doc_type": "settlement_response",
+      "incident_date_style": "abbr_ord",
+      "letter_date_style": "day_first",
+      "medical_amount_style": "k",
+      "demand_amount_style": "commas"
+    },
+    "rendered": {
+      "incident": "Dec. 15th, 2023",
+      "letter": "10 April 2024",
+      "med": "$15K",
+      "demand": "$74,000"
+    }
+  },
+  {
+    "id": "doc_06",
+    "gold": {
+      "plaintiff": "Robert Hargrove",
+      "defendant": "Brightway Logistics LLC",
+      "incident_date": "2023-11-11",
+      "letter_date": "2024-05-11",
+      "injuries": [
+        "herniated_disc"
+      ],
+      "medical_expenses": 66050,
+      "demand_amount": 286000
+    },
+    "meta": {
+      "doc_type": "demand_letter",
+      "incident_date_style": "day_first",
+      "letter_date_style": "iso",
+      "medical_amount_style": "approx",
+      "demand_amount_style": "approx"
+    },
+    "rendered": {
+      "incident": "11 November 2023",
+      "letter": "2024-05-11",
+      "med": "approximately $66,050",
+      "demand": "approximately $286,000"
+    }
+  },
+  {
+    "id": "doc_07",
+    "gold": {
+      "plaintiff": "Thomas Nguyen",
+      "defendant": "Cobalt Retail Group Corp.",
+      "incident_date": "2024-06-13",
+      "letter_date": "2025-03-31",
+      "injuries": [
+        "herniated_disc"
+      ],
+      "medical_expenses": 20000,
+      "demand_amount": 51000
+    },
+    "meta": {
+      "doc_type": "demand_letter",
+      "incident_date_style": "legal",
+      "letter_date_style": "short_year",
+      "medical_amount_style": "commas_cents",
+      "demand_amount_style": "commas_cents"
+    },
+    "rendered": {
+      "incident": "the 13th day of June, 2024",
+      "letter": "3/31/25",
+      "med": "$20,000.00",
+      "demand": "$51,000.00"
+    }
+  },
+  {
+    "id": "doc_08",
+    "gold": {
+      "plaintiff": "Emily Raman",
+      "defendant": "Pinnacle Rentals Inc.",
+      "incident_date": "2024-04-29",
+      "letter_date": "2025-01-22",
+      "injuries": [
+        "whiplash"
+      ],
+      "medical_expenses": 50000,
+      "demand_amount": 200000
+    },
+    "meta": {
+      "doc_type": "incident_summary",
+      "incident_date_style": "short_year",
+      "letter_date_style": "long",
+      "medical_amount_style": "commas_cents",
+      "demand_amount_style": "commas"
+    },
+    "rendered": {
+      "incident": "4/29/24",
+      "letter": "January 22, 2025",
+      "med": "$50,000.00",
+      "demand": "$200,000"
+    }
+  },
+  {
+    "id": "doc_09",
+    "gold": {
+      "plaintiff": "Aisha Hargrove",
+      "defendant": "Keystone Freight LLC",
+      "incident_date": "2024-07-17",
+      "letter_date": "2024-11-04",
+      "injuries": [
+        "wrist_fracture"
+      ],
+      "medical_expenses": 17550,
+      "demand_amount": 60000
+    },
+    "meta": {
+      "doc_type": "incident_summary",
+      "incident_date_style": "long",
+      "letter_date_style": "abbr_ord",
+      "medical_amount_style": "commas",
+      "demand_amount_style": "commas"
+    },
+    "rendered": {
+      "incident": "July 17, 2024",
+      "letter": "Nov. 4th, 2024",
+      "med": "$17,550",
+      "demand": "$60,000"
+    }
+  },
+  {
+    "id": "doc_10",
+    "gold": {
+      "plaintiff": "Emily Delgado",
+      "defendant": "Northgate Transit Inc.",
+      "incident_date": "2023-08-11",
+      "letter_date": "2023-11-08",
+      "injuries": [
+        "concussion",
+        "rib_fracture",
+        "wrist_fracture"
+      ],
+      "medical_expenses": 15000,
+      "demand_amount": 56000
+    },
+    "meta": {
+      "doc_type": "incident_summary",
+      "incident_date_style": "day_first",
+      "letter_date_style": "iso",
+      "medical_amount_style": "commas_cents",
+      "demand_amount_style": "commas_cents"
+    },
+    "rendered": {
+      "incident": "11 August 2023",
+      "letter": "2023-11-08",
+      "med": "$15,000.00",
+      "demand": "$56,000.00"
+    }
+  },
+  {
+    "id": "doc_11",
+    "gold": {
+      "plaintiff": "Marcus Whitfield",
+      "defendant": "Cobalt Retail Group Inc.",
+      "incident_date": "2023-11-20",
+      "letter_date": "2024-05-31",
+      "injuries": [
+        "rib_fracture"
+      ],
+      "medical_expenses": 40000,
+      "demand_amount": 113000
+    },
+    "meta": {
+      "doc_type": "demand_letter",
+      "incident_date_style": "iso",
+      "letter_date_style": "day_first",
+      "medical_amount_style": "commas_cents",
+      "demand_amount_style": "commas"
+    },
+    "rendered": {
+      "incident": "2023-11-20",
+      "letter": "31 May 2024",
+      "med": "$40,000.00",
+      "demand": "$113,000"
+    }
+  },
+  {
+    "id": "doc_12",
+    "gold": {
+      "plaintiff": "Hannah Brennan",
+      "defendant": "Harborview Grocers Inc.",
+      "incident_date": "2023-06-11",
+      "letter_date": "2024-03-21",
+      "injuries": [
+        "facial_laceration",
+        "rib_fracture",
+        "torn_acl"
+      ],
+      "medical_expenses": 15000,
+      "demand_amount": 75000
+    },
+    "meta": {
+      "doc_type": "intake_memo",
+      "incident_date_style": "iso",
+      "letter_date_style": "abbr_ord",
+      "medical_amount_style": "commas_cents",
+      "demand_amount_style": "commas"
+    },
+    "rendered": {
+      "incident": "2023-06-11",
+      "letter": "Mar. 21st, 2024",
+      "med": "$15,000.00",
+      "demand": "$75,000"
+    }
+  },
+  {
+    "id": "doc_13",
+    "gold": {
+      "plaintiff": "Hannah Tran",
+      "defendant": "Brightway Logistics LLC",
+      "incident_date": "2023-10-11",
+      "letter_date": "2024-01-01",
+      "injuries": [
+        "rib_fracture"
+      ],
+      "medical_expenses": 25000,
+      "demand_amount": 75000
+    },
+    "meta": {
+      "doc_type": "intake_memo",
+      "incident_date_style": "short_year",
+      "letter_date_style": "day_first",
+      "medical_amount_style": "commas_cents",
+      "demand_amount_style": "commas_cents"
+    },
+    "rendered": {
+      "incident": "10/11/23",
+      "letter": "1 January 2024",
+      "med": "$25,000.00",
+      "demand": "$75,000.00"
+    }
+  },
+  {
+    "id": "doc_14",
+    "gold": {
+      "plaintiff": "Robert Tran",
+      "defendant": "Brightway Logistics Corp.",
+      "incident_date": "2023-09-13",
+      "letter_date": "2024-01-03",
+      "injuries": [
+        "shoulder_dislocation",
+        "torn_acl"
+      ],
+      "medical_expenses": 84700,
+      "demand_amount": 395000
+    },
+    "meta": {
+      "doc_type": "settlement_response",
+      "incident_date_style": "abbr_ord",
+      "letter_date_style": "us_numeric",
+      "medical_amount_style": "commas",
+      "demand_amount_style": "commas"
+    },
+    "rendered": {
+      "incident": "Sep. 13th, 2023",
+      "letter": "01/03/2024",
+      "med": "$84,700",
+      "demand": "$395,000"
+    }
+  },
+  {
+    "id": "doc_15",
+    "gold": {
+      "plaintiff": "Priya Kowalski",
+      "defendant": "Harborview Grocers LLC",
+      "incident_date": "2024-04-26",
+      "letter_date": "2024-10-16",
+      "injuries": [
+        "facial_laceration"
+      ],
+      "medical_expenses": 43800,
+      "demand_amount": 134000
+    },
+    "meta": {
+      "doc_type": "incident_summary",
+      "incident_date_style": "iso",
+      "letter_date_style": "short_year",
+      "medical_amount_style": "commas",
+      "demand_amount_style": "commas_cents"
+    },
+    "rendered": {
+      "incident": "2024-04-26",
+      "letter": "10/16/24",
+      "med": "$43,800",
+      "demand": "$134,000.00"
+    }
+  },
+  {
+    "id": "doc_16",
+    "gold": {
+      "plaintiff": "Aisha Alvarez",
+      "defendant": "Harborview Grocers Inc.",
+      "incident_date": "2023-11-18",
+      "letter_date": "2024-08-27",
+      "injuries": [
+        "herniated_disc",
+        "torn_acl",
+        "whiplash"
+      ],
+      "medical_expenses": 27450,
+      "demand_amount": 120000
+    },
+    "meta": {
+      "doc_type": "intake_memo",
+      "incident_date_style": "abbr_ord",
+      "letter_date_style": "us_numeric",
+      "medical_amount_style": "commas",
+      "demand_amount_style": "commas"
+    },
+    "rendered": {
+      "incident": "Nov. 18th, 2023",
+      "letter": "08/27/2024",
+      "med": "$27,450",
+      "demand": "$120,000"
+    }
+  },
+  {
+    "id": "doc_17",
+    "gold": {
+      "plaintiff": "Emily Raman",
+      "defendant": "Keystone Freight LLC",
+      "incident_date": "2024-01-24",
+      "letter_date": "2024-06-21",
+      "injuries": [
+        "facial_laceration",
+        "herniated_disc",
+        "torn_acl"
+      ],
+      "medical_expenses": 40000,
+      "demand_amount": 121000
+    },
+    "meta": {
+      "doc_type": "demand_letter",
+      "incident_date_style": "iso",
+      "letter_date_style": "long",
+      "medical_amount_style": "words",
+      "demand_amount_style": "commas"
+    },
+    "rendered": {
+      "incident": "2024-01-24",
+      "letter": "June 21, 2024",
+      "med": "forty thousand dollars ($40,000)",
+      "demand": "$121,000"
+    }
+  },
+  {
+    "id": "doc_18",
+    "gold": {
+      "plaintiff": "Daniel Raman",
+      "defendant": "Brightway Logistics LLC",
+      "incident_date": "2024-05-01",
+      "letter_date": "2025-05-08",
+      "injuries": [
+        "facial_laceration"
+      ],
+      "medical_expenses": 30000,
+      "demand_amount": 120000
+    },
+    "meta": {
+      "doc_type": "incident_summary",
+      "incident_date_style": "long",
+      "letter_date_style": "legal",
+      "medical_amount_style": "commas",
+      "demand_amount_style": "commas_cents"
+    },
+    "rendered": {
+      "incident": "May 1, 2024",
+      "letter": "the 8th day of May, 2025",
+      "med": "$30,000",
+      "demand": "$120,000.00"
+    }
+  },
+  {
+    "id": "doc_19",
+    "gold": {
+      "plaintiff": "James Hargrove",
+      "defendant": "Summit Ridge Properties LLC",
+      "incident_date": "2024-07-26",
+      "letter_date": "2025-07-25",
+      "injuries": [
+        "facial_laceration",
+        "torn_acl"
+      ],
+      "medical_expenses": 75000,
+      "demand_amount": 343000
+    },
+    "meta": {
+      "doc_type": "settlement_response",
+      "incident_date_style": "abbr_ord",
+      "letter_date_style": "short_year",
+      "medical_amount_style": "commas_cents",
+      "demand_amount_style": "commas"
+    },
+    "rendered": {
+      "incident": "Jul. 26th, 2024",
+      "letter": "7/25/25",
+      "med": "$75,000.00",
+      "demand": "$343,000"
+    }
+  },
+  {
+    "id": "doc_20",
+    "gold": {
+      "plaintiff": "Daniel Nguyen",
+      "defendant": "Northgate Transit LLC",
+      "incident_date": "2023-08-29",
+      "letter_date": "2024-03-15",
+      "injuries": [
+        "rib_fracture",
+        "torn_acl"
+      ],
+      "medical_expenses": 16250,
+      "demand_amount": 50000
+    },
+    "meta": {
+      "doc_type": "demand_letter",
+      "incident_date_style": "us_numeric",
+      "letter_date_style": "us_numeric",
+      "medical_amount_style": "commas_cents",
+      "demand_amount_style": "k"
+    },
+    "rendered": {
+      "incident": "08/29/2023",
+      "letter": "03/15/2024",
+      "med": "$16,250.00",
+      "demand": "$50K"
+    }
+  },
+  {
+    "id": "doc_21",
+    "gold": {
+      "plaintiff": "Maria Abernathy",
+      "defendant": "Pinnacle Rentals LLC",
+      "incident_date": "2023-12-27",
+      "letter_date": "2024-07-26",
+      "injuries": [
+        "shoulder_dislocation",
+        "torn_acl"
+      ],
+      "medical_expenses": 84500,
+      "demand_amount": 250000
+    },
+    "meta": {
+      "doc_type": "incident_summary",
+      "incident_date_style": "legal",
+      "letter_date_style": "legal",
+      "medical_amount_style": "commas",
+      "demand_amount_style": "approx"
+    },
+    "rendered": {
+      "incident": "the 27th day of December, 2023",
+      "letter": "the 26th day of July, 2024",
+      "med": "$84,500",
+      "demand": "approximately $250,000"
+    }
+  },
+  {
+    "id": "doc_22",
+    "gold": {
+      "plaintiff": "Priya Abernathy",
+      "defendant": "Northgate Transit Inc.",
+      "incident_date": "2024-01-24",
+      "letter_date": "2024-09-07",
+      "injuries": [
+        "facial_laceration"
+      ],
+      "medical_expenses": 45000,
+      "demand_amount": 144000
+    },
+    "meta": {
+      "doc_type": "intake_memo",
+      "incident_date_style": "legal",
+      "letter_date_style": "us_numeric",
+      "medical_amount_style": "words",
+      "demand_amount_style": "commas"
+    },
+    "rendered": {
+      "incident": "the 24th day of January, 2024",
+      "letter": "09/07/2024",
+      "med": "forty-five thousand dollars ($45,000)",
+      "demand": "$144,000"
+    }
+  },
+  {
+    "id": "doc_23",
+    "gold": {
+      "plaintiff": "Grace Alvarez",
+      "defendant": "Keystone Freight Inc.",
+      "incident_date": "2024-09-28",
+      "letter_date": "2025-02-13",
+      "injuries": [
+        "concussion"
+      ],
+      "medical_expenses": 56450,
+      "demand_amount": 200000
+    },
+    "meta": {
+      "doc_type": "demand_letter",
+      "incident_date_style": "long",
+      "letter_date_style": "long",
+      "medical_amount_style": "commas",
+      "demand_amount_style": "words"
+    },
+    "rendered": {
+      "incident": "September 28, 2024",
+      "letter": "February 13, 2025",
+      "med": "$56,450",
+      "demand": "two hundred thousand dollars ($200,000)"
+    }
+  },
+  {
+    "id": "doc_24",
+    "gold": {
+      "plaintiff": "Thomas Okafor",
+      "defendant": "Harborview Grocers Inc.",
+      "incident_date": "2024-10-04",
+      "letter_date": "2025-04-06",
+      "injuries": [
+        "torn_acl"
+      ],
+      "medical_expenses": 78050,
+      "demand_amount": 250000
+    },
+    "meta": {
+      "doc_type": "settlement_response",
+      "incident_date_style": "short_year",
+      "letter_date_style": "long",
+      "medical_amount_style": "approx",
+      "demand_amount_style": "commas"
+    },
+    "rendered": {
+      "incident": "10/4/24",
+      "letter": "April 6, 2025",
+      "med": "approximately $78,050",
+      "demand": "$250,000"
+    }
+  },
+  {
+    "id": "doc_25",
+    "gold": {
+      "plaintiff": "Thomas Raman",
+      "defendant": "Cobalt Retail Group Inc.",
+      "incident_date": "2024-10-28",
+      "letter_date": "2025-05-14",
+      "injuries": [
+        "facial_laceration",
+        "herniated_disc",
+        "shoulder_dislocation"
+      ],
+      "medical_expenses": 40000,
+      "demand_amount": 185000
+    },
+    "meta": {
+      "doc_type": "demand_letter",
+      "incident_date_style": "day_first",
+      "letter_date_style": "iso",
+      "medical_amount_style": "commas",
+      "demand_amount_style": "commas"
+    },
+    "rendered": {
+      "incident": "28 October 2024",
+      "letter": "2025-05-14",
+      "med": "$40,000",
+      "demand": "$185,000"
+    }
+  },
+  {
+    "id": "doc_26",
+    "gold": {
+      "plaintiff": "Grace Nguyen",
+      "defendant": "Redline Delivery Services Corp.",
+      "incident_date": "2023-10-10",
+      "letter_date": "2024-09-18",
+      "injuries": [
+        "herniated_disc"
+      ],
+      "medical_expenses": 30000,
+      "demand_amount": 112000
+    },
+    "meta": {
+      "doc_type": "demand_letter",
+      "incident_date_style": "long",
+      "letter_date_style": "us_numeric",
+      "medical_amount_style": "commas_cents",
+      "demand_amount_style": "commas"
+    },
+    "rendered": {
+      "incident": "October 10, 2023",
+      "letter": "09/18/2024",
+      "med": "$30,000.00",
+      "demand": "$112,000"
+    }
+  },
+  {
+    "id": "doc_27",
+    "gold": {
+      "plaintiff": "Emily Brennan",
+      "defendant": "Cobalt Retail Group Inc.",
+      "incident_date": "2024-04-09",
+      "letter_date": "2024-10-24",
+      "injuries": [
+        "torn_acl",
+        "whiplash"
+      ],
+      "medical_expenses": 30000,
+      "demand_amount": 84000
+    },
+    "meta": {
+      "doc_type": "settlement_response",
+      "incident_date_style": "short_year",
+      "letter_date_style": "long",
+      "medical_amount_style": "commas",
+      "demand_amount_style": "commas"
+    },
+    "rendered": {
+      "incident": "4/9/24",
+      "letter": "October 24, 2024",
+      "med": "$30,000",
+      "demand": "$84,000"
+    }
+  },
+  {
+    "id": "doc_28",
+    "gold": {
+      "plaintiff": "Priya Nguyen",
+      "defendant": "Brightway Logistics LLC",
+      "incident_date": "2023-05-10",
+      "letter_date": "2024-05-30",
+      "injuries": [
+        "shoulder_dislocation",
+        "whiplash"
+      ],
+      "medical_expenses": 40000,
+      "demand_amount": 150000
+    },
+    "meta": {
+      "doc_type": "demand_letter",
+      "incident_date_style": "us_numeric",
+      "letter_date_style": "day_first",
+      "medical_amount_style": "words",
+      "demand_amount_style": "commas_cents"
+    },
+    "rendered": {
+      "incident": "05/10/2023",
+      "letter": "30 May 2024",
+      "med": "forty thousand dollars ($40,000)",
+      "demand": "$150,000.00"
+    }
+  },
+  {
+    "id": "doc_29",
+    "gold": {
+      "plaintiff": "Daniel Whitfield",
+      "defendant": "Evergreen Home Supply LLC",
+      "incident_date": "2024-09-25",
+      "letter_date": "2025-03-19",
+      "injuries": [
+        "facial_laceration",
+        "herniated_disc",
+        "shoulder_dislocation"
+      ],
+      "medical_expenses": 50000,
+      "demand_amount": 200000
+    },
+    "meta": {
+      "doc_type": "demand_letter",
+      "incident_date_style": "iso",
+      "letter_date_style": "long",
+      "medical_amount_style": "commas_cents",
+      "demand_amount_style": "commas_cents"
+    },
+    "rendered": {
+      "incident": "2024-09-25",
+      "letter": "March 19, 2025",
+      "med": "$50,000.00",
+      "demand": "$200,000.00"
+    }
+  },
+  {
+    "id": "doc_30",
+    "gold": {
+      "plaintiff": "Carlos Nguyen",
+      "defendant": "Brightway Logistics Inc.",
+      "incident_date": "2023-10-17",
+      "letter_date": "2024-08-04",
+      "injuries": [
+        "herniated_disc"
+      ],
+      "medical_expenses": 30000,
+      "demand_amount": 80000
+    },
+    "meta": {
+      "doc_type": "settlement_response",
+      "incident_date_style": "long",
+      "letter_date_style": "us_numeric",
+      "medical_amount_style": "words",
+      "demand_amount_style": "commas"
+    },
+    "rendered": {
+      "incident": "October 17, 2023",
+      "letter": "08/04/2024",
+      "med": "thirty thousand dollars ($30,000)",
+      "demand": "$80,000"
+    }
+  }
+]

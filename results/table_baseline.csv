@@ -1,0 +1,31 @@
+doc_id,plaintiff,defendant,incident_date,letter_date,injuries,medical_expenses,demand_amount
+doc_01,Marcus Nguyen,Brightway Logistics Inc,,2024-07-04,,86150.0,250.0
+doc_02,Hannah Abernathy,"Redline Delivery Services, Inc",2023-06-04,2023-03-13,,16150.0,60000.0
+doc_03,Hannah Delgado,Evergreen Home Supply Inc,2023-08-23,2023-02-27,,49050.0,148000.0
+doc_04,,Redline Delivery Services Inc,,2023-05-22,with whiplash and a; a dislocated shoulder. Medical,12800.0,52000.0
+doc_05,Sofia Tran,Evergreen Home Supply Corp,,2024-04-10,with whiplash . Your; a dislocated shoulder and,15.0,74000.0
+doc_06,Robert Hargrove,Brightway Logistics LLC,2023-11-11,2024-05-11,,66050.0,286000.0
+doc_07,Thomas Nguyen,Cobalt Retail Group Corp,,,,20000.0,51000.0
+doc_08,Emily Raman,Pinnacle Rentals Inc,,2025-01-22,indicate whiplash . Billing:,50000.0,200000.0
+doc_09,Aisha Hargrove,Keystone Freight LLC,,2024-07-17,wrist fracture . Billing:,17550.0,60000.0
+doc_10,Emily Delgado,"Northgate Transit, Inc",2023-11-08,2023-08-11,"wrist fracture , fractured; fracture, fractured ribs and",15000.0,56000.0
+doc_11,Marcus Whitfield,Cobalt Retail Group Inc,2023-11-20,2024-05-31,,40000.0,113000.0
+doc_12,,"Harborview Grocers, Inc",,2023-06-11,,15000.0,75000.0
+doc_13,,Brightway Logistics LLC,,2024-01-01,,25000.0,75000.0
+doc_14,Robert Tran,"Brightway Logistics, Corp",,2024-01-03,a dislocated shoulder and,84700.0,395000.0
+doc_15,Priya Kowalski,Harborview Grocers LLC,,2024-04-26,,43800.0,134000.0
+doc_16,,Harborview Grocers Inc,,2024-08-27,,27450.0,120000.0
+doc_17,Emily Raman,Keystone Freight LLC,2024-01-24,2024-06-21,"a herniated disc and; a torn ACL , a",40000.0,121000.0
+doc_18,Daniel Raman,"Brightway Logistics, LLC",,2024-05-01,facial laceration . Billing:,30000.0,120000.0
+doc_19,James Hargrove,Summit Ridge Properties LLC,,,,75000.0,343000.0
+doc_20,Daniel Nguyen,Northgate Transit LLC,2023-08-29,2024-03-15,,16250.0,50.0
+doc_21,Maria Abernathy,Pinnacle Rentals LLC,,,a torn ACL . Billing:; a dislocated shoulder and,84500.0,250000.0
+doc_22,,"Northgate Transit, Inc",,2024-09-07,facial laceration . Medical,45000.0,144000.0
+doc_23,Grace Alvarez,Keystone Freight Inc,,2025-02-13,,56450.0,200000.0
+doc_24,Thomas Okafor,Harborview Grocers Inc,,2025-04-06,,78050.0,250000.0
+doc_25,Thomas Raman,Cobalt Retail Group Inc,2024-10-28,2025-05-14,a herniated disc and; shoulder dislocation . Mr.,40000.0,185000.0
+doc_26,Grace Nguyen,Redline Delivery Services Corp,2023-10-10,2024-09-18,,30000.0,112000.0
+doc_27,Emily Brennan,"Cobalt Retail Group, Inc",,2024-10-24,with whiplash . Your,30000.0,84000.0
+doc_28,Priya Nguyen,Brightway Logistics LLC,2023-05-10,2024-05-30,with whiplash and a; shoulder dislocation . Ms.,40000.0,150000.0
+doc_29,Daniel Whitfield,Evergreen Home Supply LLC,2024-09-25,2025-03-19,"a dislocated shoulder, a",50000.0,200000.0
+doc_30,Carlos Nguyen,"Brightway Logistics, Inc",2023-10-17,2024-08-04,,30000.0,80000.0

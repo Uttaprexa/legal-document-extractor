@@ -1,0 +1,63 @@
+doc_id,doc_type,field,gold,predicted,failure_type
+doc_01,settlement_response,incident_date,2023-12-15,,date not found (format: legal)
+doc_01,settlement_response,demand_amount,250000,250.0,"amount mis-scaled, K/thousand notation (format: k)"
+doc_01,settlement_response,injuries,['herniated_disc'],[],missed: herniated_disc
+doc_02,incident_summary,incident_date,2023-03-13,2023-06-04,incident/letter date swapped
+doc_02,incident_summary,letter_date,2023-06-04,2023-03-13,incident/letter date swapped
+doc_02,incident_summary,injuries,['torn_acl'],[],missed: torn_acl
+doc_03,incident_summary,incident_date,2023-02-27,2023-08-23,incident/letter date swapped
+doc_03,incident_summary,letter_date,2023-08-23,2023-02-27,incident/letter date swapped
+doc_03,incident_summary,injuries,['rib_fracture'],[],missed: rib_fracture
+doc_04,intake_memo,plaintiff,Marcus Castillo,,party not found
+doc_04,intake_memo,incident_date,2023-05-22,,date not found (format: day_first)
+doc_04,intake_memo,letter_date,2024-04-06,2023-05-22,incident/letter date swapped
+doc_05,settlement_response,incident_date,2023-12-15,,date not found (format: abbr_ord)
+doc_05,settlement_response,medical_expenses,15000,15.0,"amount mis-scaled, K/thousand notation (format: k)"
+doc_06,demand_letter,injuries,['herniated_disc'],[],missed: herniated_disc
+doc_07,demand_letter,incident_date,2024-06-13,,date not found (format: legal)
+doc_07,demand_letter,letter_date,2025-03-31,,date not found (format: short_year)
+doc_07,demand_letter,injuries,['herniated_disc'],[],missed: herniated_disc
+doc_08,incident_summary,incident_date,2024-04-29,,date not found (format: short_year)
+doc_09,incident_summary,incident_date,2024-07-17,,date not found (format: long)
+doc_09,incident_summary,letter_date,2024-11-04,2024-07-17,incident/letter date swapped
+doc_10,incident_summary,incident_date,2023-08-11,2023-11-08,incident/letter date swapped
+doc_10,incident_summary,letter_date,2023-11-08,2023-08-11,incident/letter date swapped
+doc_10,incident_summary,injuries,"['concussion', 'rib_fracture', 'wrist_fracture']","['wrist fracture , fractured', 'fracture, fractured ribs and']",missed: concussion
+doc_11,demand_letter,injuries,['rib_fracture'],[],missed: rib_fracture
+doc_12,intake_memo,plaintiff,Hannah Brennan,,party not found
+doc_12,intake_memo,incident_date,2023-06-11,,date not found (format: iso)
+doc_12,intake_memo,letter_date,2024-03-21,2023-06-11,incident/letter date swapped
+doc_12,intake_memo,injuries,"['facial_laceration', 'rib_fracture', 'torn_acl']",[],"missed: facial_laceration,rib_fracture,torn_acl"
+doc_13,intake_memo,plaintiff,Hannah Tran,,party not found
+doc_13,intake_memo,incident_date,2023-10-11,,date not found (format: short_year)
+doc_13,intake_memo,injuries,['rib_fracture'],[],missed: rib_fracture
+doc_14,settlement_response,incident_date,2023-09-13,,date not found (format: abbr_ord)
+doc_14,settlement_response,injuries,"['shoulder_dislocation', 'torn_acl']",['a dislocated shoulder and'],missed: torn_acl
+doc_15,incident_summary,incident_date,2024-04-26,,date not found (format: iso)
+doc_15,incident_summary,letter_date,2024-10-16,2024-04-26,incident/letter date swapped
+doc_15,incident_summary,injuries,['facial_laceration'],[],missed: facial_laceration
+doc_16,intake_memo,plaintiff,Aisha Alvarez,,party not found
+doc_16,intake_memo,incident_date,2023-11-18,,date not found (format: abbr_ord)
+doc_16,intake_memo,injuries,"['herniated_disc', 'torn_acl', 'whiplash']",[],"missed: herniated_disc,torn_acl,whiplash"
+doc_17,demand_letter,injuries,"['facial_laceration', 'herniated_disc', 'torn_acl']","['a herniated disc and', 'a torn ACL , a']",missed: facial_laceration
+doc_18,incident_summary,incident_date,2024-05-01,,date not found (format: long)
+doc_18,incident_summary,letter_date,2025-05-08,2024-05-01,incident/letter date swapped
+doc_19,settlement_response,incident_date,2024-07-26,,date not found (format: abbr_ord)
+doc_19,settlement_response,letter_date,2025-07-25,,date not found (format: short_year)
+doc_19,settlement_response,injuries,"['facial_laceration', 'torn_acl']",[],"missed: facial_laceration,torn_acl"
+doc_20,demand_letter,demand_amount,50000,50.0,"amount mis-scaled, K/thousand notation (format: k)"
+doc_20,demand_letter,injuries,"['rib_fracture', 'torn_acl']",[],"missed: rib_fracture,torn_acl"
+doc_21,incident_summary,incident_date,2023-12-27,,date not found (format: legal)
+doc_21,incident_summary,letter_date,2024-07-26,,date not found (format: legal)
+doc_22,intake_memo,plaintiff,Priya Abernathy,,party not found
+doc_22,intake_memo,incident_date,2024-01-24,,date not found (format: legal)
+doc_23,demand_letter,incident_date,2024-09-28,,date not found (format: long)
+doc_23,demand_letter,injuries,['concussion'],[],missed: concussion
+doc_24,settlement_response,incident_date,2024-10-04,,date not found (format: short_year)
+doc_24,settlement_response,injuries,['torn_acl'],[],missed: torn_acl
+doc_25,demand_letter,injuries,"['facial_laceration', 'herniated_disc', 'shoulder_dislocation']","['a herniated disc and', 'shoulder dislocation . Mr.']",missed: facial_laceration
+doc_26,demand_letter,injuries,['herniated_disc'],[],missed: herniated_disc
+doc_27,settlement_response,incident_date,2024-04-09,,date not found (format: short_year)
+doc_27,settlement_response,injuries,"['torn_acl', 'whiplash']",['with whiplash . Your'],missed: torn_acl
+doc_29,demand_letter,injuries,"['facial_laceration', 'herniated_disc', 'shoulder_dislocation']","['a dislocated shoulder, a']","missed: facial_laceration,herniated_disc"
+doc_30,settlement_response,injuries,['herniated_disc'],[],missed: herniated_disc
